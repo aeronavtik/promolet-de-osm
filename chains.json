@@ -1,0 +1,17 @@
+{
+    "re": "/(?:^lidl\\b|^aldi\\s*nord\\b|^(aldi\\s*s(ü|ue)d|hofer)\\b|^kaufland\\b|\\b(edeka|e[\\s-]*center|e[\\s-]*neukauf)\\b|^netto\\s*marken|^netto\\s*(\\(|scottie|dansk|supermarkt|a\\/s)|^rewe\\b(?!.*(getränke|to\\s*go))|^penny\\b|^norma\\b|^marktkauf\\b|^globus(?!\\s*-?\\s*(baumarkt|fachm|garten))\\b|^hit(\\s|-|$)|^famila\\b|^combi(\\s|$)|^tegut\\b|^nahkauf\\b|^wasgau\\b|^feneberg\\b|^simmel\\b|^markant\\b|^konsum\\s+leipzig|^konsum\\s+dresden|^v[\\s-]?markt\\b|^diska\\b|^k\\s*[+&]\\s*k\\b|^denn.?s\\b|^alnatura\\b|^metro(\\s|$)|^selgros\\b|^transgourmet\\b|^getränke\\s*hoffmann\\b|^trinkgut\\b|^fristo\\b|^getränkeland\\b|\\borterer\\b|^logo\\s*(-\\s*)?getränke|^hol\\s*.?\\s*ab\\b|^dm(\\s|-|$)|\\brossmann\\b|^müller(\\s+drogerie.*)?$|^budni|^toom\\b|^bauhaus\\b|^hornbach\\b|^obi\\b|^hagebau|^globus\\s*-?\\s*baumarkt|^sonderpreis[\\s-]*baumarkt|^v[\\s-]?baumarkt|^pflanzen[\\s-]*kölle|^ikea\\b|^xxx\\s*lutz|^jysk\\b|^roller(\\s|$)|^poco\\b|^(möbel\\s+)?höffner\\b|\\bsegmüller\\b|^sconto\\b|\\bzurbrüggen\\b|\\bostermann\\b|\\bschaffrath\\b|\\bknuffmann\\b|^k\\.?n\\.?a\\.?s\\.?t\\b|^opti[\\s-]*(wohnwelt|megastore|polsterwelt)|^küchen\\s*aktuell|^matratzen\\s*concord|^action$|^woolworth\\b|^tedi\\b|^tchibo\\b|^thomas\\s*philipps|^jawoll\\b|^mäc[\\s-]*geiz|^centershop\\b|^euro\\s*shop\\b|^wiglo\\b|^mc\\s*paper\\b|^media\\s*markt\\b|^saturn\\b|^expert(\\s|$)|^medimax\\b|^(ep\\s*:|electronic\\s*partner)|^kik\\b|^nkd\\b|^awg([\\s-]+mode.*)?$|^takko\\b|^c\\s*&\\s*a\\b|^deichmann\\b|\\bfressnapf\\b|^zoo\\s*(&|und)\\s*co\\b|^decathlon\\b)/iu",
+    "wikidata": [
+        "Q151954",
+        "Q41171373",
+        "Q41171672",
+        "Q685967",
+        "Q701755",
+        "Q879858",
+        "Q552652",
+        "Q16968817",
+        "Q284688",
+        "Q450180",
+        "Q266572",
+        "Q138913"
+    ]
+}
