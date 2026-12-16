@@ -341,6 +341,13 @@ while (($line = fgets($fh)) !== false) {
     if (! isset($types[$prefix]) or ! ctype_digit(substr($id, 1))) {
         continue;
     }
+    // Полигон osmium (a) — это линия с удвоенным номером или мультиполигон с номером 2n + 1: без пересчёта контур здания попадал
+    // в файл дважды, второй раз — с чужим номером
+    if ($prefix === 'a') {
+        $area = (int) substr($id, 1);
+        $prefix = $area % 2 ? 'r' : 'w';
+        $id = $prefix.intdiv($area, 2);
+    }
     if (isset($seen[$set][$id])) {
         continue;
     }
