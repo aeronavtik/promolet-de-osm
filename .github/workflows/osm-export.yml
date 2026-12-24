@@ -1,5 +1,5 @@
 # Еженедельная выгрузка магазинов, торговых центров и ориентиров Германии из OpenStreetMap
-# для карты магазинов tieferpreis.de (копия workflow aeronavtik/alelehti-osm с немецкими данными, 16.12.2026). Результат публикуется на GitHub Pages:
+# для карты магазинов tieferpreis.de (копия workflow aeronavtik/promolet-fi-osm с немецкими данными, 16.12.2026). Результат публикуется на GitHub Pages:
 #   https://<пользователь>.github.io/<репозиторий>/meta.json, food.json, other.json, places.json
 
 name: OSM export

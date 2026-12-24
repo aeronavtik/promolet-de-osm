@@ -2,7 +2,7 @@
 
 /*
  Постобработка выгрузки OpenStreetMap для карты магазинов tieferpreis.de (запускается в GitHub Actions).
- Копия build.php из aeronavtik/alelehti-osm с немецкой границей и отбором по списку сетей chains.json (16.12.2026).
+ Копия build.php из aeronavtik/promolet-fi-osm с немецкой границей и отбором по списку сетей chains.json (16.12.2026).
 
  php build.php border border.geojson border-de.geojson
      Из полигонов, выгруженных osmium, оставляет границу Германии (ISO3166-1=DE) одним объектом — для osmium extract.
