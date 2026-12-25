@@ -1,10 +1,10 @@
-# TieferPreis.de OSM export (Deutschland)
+# Promolet.de OSM export (Deutschland)
 
-Wöchentlicher Export von Filialen deutscher Handelsketten aus OpenStreetMap für den [Filialfinder](https://tieferpreis.de/filialen/)
-von [TieferPreis.de](https://tieferpreis.de/): Supermärkte, Discounter, Drogerien, Bau- und Möbelmärkte, dazu Einkaufszentren und
+Wöchentlicher Export von Filialen deutscher Handelsketten aus OpenStreetMap für den [Filialfinder](https://promolet.de/filialen/)
+von [Promolet.de](https://promolet.de/): Supermärkte, Discounter, Drogerien, Bau- und Möbelmärkte, dazu Einkaufszentren und
 Orientierungspunkte. Die Dateien liegen auf GitHub Pages im Format einer Overpass-API-Antwort. Daten © OpenStreetMap-Mitwirkende, ODbL.
 
-Еженедельная выгрузка из OpenStreetMap для [карты магазинов](https://tieferpreis.de/filialen/) сайта TieferPreis.de: магазины немецких
+Еженедельная выгрузка из OpenStreetMap для [карты магазинов](https://promolet.de/filialen/) сайта Promolet.de: магазины немецких
 сетей (список — `chains.json`), торговые центры и ориентиры (вокзалы, автовокзалы, рынки, ратуши, больницы, почта, церкви, музеи).
 
 Раз в неделю, в субботу вечером (запасной запуск — во вторник), GitHub Actions скачивает выгрузку Германии с [Geofabrik](https://download.geofabrik.de/europe/germany.html) (~4,9 ГБ), отбирает нужные объекты
